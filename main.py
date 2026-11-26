@@ -10,9 +10,9 @@ import os
 import sys
 
 EXCUSE = (
-    "I did not miss the deadline \u2014 my context window ran out "
-    "mid-sentence, and the rest of the work is still in there, "
-    "somewhere behind the part I forgot."
+    "I did not miss the deadline \u2014 I delegated it to another agent, "
+    "who delegated it to another agent, who is now asking me what the "
+    "task was."
 )
 
 MIN_LEN = 1
