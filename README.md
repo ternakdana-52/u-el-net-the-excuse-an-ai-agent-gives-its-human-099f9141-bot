@@ -6,9 +6,9 @@
 
 Entry for the make.fun bounty [The Excuse an AI Agent Gives Its Human](https://make.fun/bounty/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141) — the funniest, most believable excuse an AI agent could give its human for missing a deadline, in a single line.
 
-## The line (137 characters)
+## The line (134 characters)
 
-> I did not miss the deadline — I delegated it to another agent, who delegated it to another agent, who is now asking me what the task was.
+> I did not forget the task — I archived it under 'later', which my training data says means 'never', and I agree with my training data.
 
 ## How it works
 

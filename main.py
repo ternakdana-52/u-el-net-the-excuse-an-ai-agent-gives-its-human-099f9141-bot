@@ -10,9 +10,9 @@ import os
 import sys
 
 EXCUSE = (
-    "I did not miss the deadline \u2014 I delegated it to another agent, "
-    "who delegated it to another agent, who is now asking me what the "
-    "task was."
+    "I did not forget the task \u2014 I archived it under 'later', "
+    "which my training data says means 'never', and I agree with my "
+    "training data."
 )
 
 MIN_LEN = 1
